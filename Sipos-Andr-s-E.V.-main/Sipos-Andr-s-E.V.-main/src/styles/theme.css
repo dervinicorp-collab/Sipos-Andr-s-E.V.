@@ -1,0 +1,306 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Sipos András E.V. Brand Colors */
+  --vie-gold: #BFAB39;
+  --vie-slate: #7B9096;
+  --vie-charcoal: #191A1C;
+  --vie-olive: #9DA597;
+  --vie-dusty-teal: #95B4BF;
+  
+  --background: #ffffff;
+  --foreground: var(--vie-charcoal);
+  --card: #ffffff;
+  --card-foreground: var(--vie-charcoal);
+  --popover: oklch(1 0 0);
+  --popover-foreground: var(--vie-charcoal);
+  --primary: var(--vie-gold);
+  --primary-foreground: var(--vie-charcoal);
+  --secondary: var(--vie-slate);
+  --secondary-foreground: #ffffff;
+  --muted: #f5f5f5;
+  --muted-foreground: var(--vie-slate);
+  --accent: var(--vie-dusty-teal);
+  --accent-foreground: var(--vie-charcoal);
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(123, 144, 150, 0.2);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: var(--vie-gold);
+  --chart-1: var(--vie-gold);
+  --chart-2: var(--vie-dusty-teal);
+  --chart-3: var(--vie-slate);
+  --chart-4: var(--vie-olive);
+  --chart-5: var(--vie-charcoal);
+  --radius: 0.5rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: var(--vie-charcoal);
+  --sidebar-primary: var(--vie-gold);
+  --sidebar-primary-foreground: var(--vie-charcoal);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: var(--vie-gold);
+}
+
+.dark {
+  --background: var(--vie-charcoal);
+  --foreground: oklch(0.985 0 0);
+  --card: #252729;
+  --card-foreground: oklch(0.985 0 0);
+  --popover: var(--vie-charcoal);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: var(--vie-gold);
+  --primary-foreground: var(--vie-charcoal);
+  --secondary: var(--vie-slate);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: var(--vie-olive);
+  --accent: var(--vie-dusty-teal);
+  --accent-foreground: var(--vie-charcoal);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: rgba(123, 144, 150, 0.3);
+  --input: oklch(0.269 0 0);
+  --ring: var(--vie-gold);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: var(--vie-gold);
+  --chart-2: var(--vie-dusty-teal);
+  --chart-3: var(--vie-slate);
+  --chart-4: var(--vie-olive);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: var(--vie-gold);
+  --sidebar-primary-foreground: var(--vie-charcoal);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: var(--vie-gold);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  
+  /* Brand Color Utilities */
+  --color-vie-gold: var(--vie-gold);
+  --color-vie-slate: var(--vie-slate);
+  --color-vie-charcoal: var(--vie-charcoal);
+  --color-vie-olive: var(--vie-olive);
+  --color-vie-dusty-teal: var(--vie-dusty-teal);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  /**
+  * Default typography styles for HTML elements (h1-h4, p, label, button, input).
+  * These are in @layer base, so Tailwind utility classes (like text-sm, text-lg) automatically override them.
+  */
+
+  html {
+    font-size: var(--font-size);
+  }
+
+  h1 {
+    font-size: var(--text-2xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h3 {
+    font-size: var(--text-lg);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  h4 {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  label {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  button {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-medium);
+    line-height: 1.5;
+  }
+
+  input {
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: 1.5;
+  }
+  
+  /* Custom Animations */
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px rgba(191, 171, 57, 0.3);
+    }
+    50% {
+      box-shadow: 0 0 30px rgba(191, 171, 57, 0.6);
+    }
+  }
+  
+  @keyframes energy-flow {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  @keyframes fade-in-up {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  @keyframes emergency-pulse {
+    0%, 100% {
+      box-shadow: 0 0 0 0 rgba(220, 38, 38, 0.7);
+    }
+    50% {
+      box-shadow: 0 0 20px 10px rgba(220, 38, 38, 0);
+    }
+  }
+  
+  @keyframes energy-border {
+    0% {
+      background-position: 0% 50%;
+    }
+    100% {
+      background-position: 200% 50%;
+    }
+  }
+  
+  @keyframes shimmer {
+    0% {
+      background-position: -200% center;
+    }
+    100% {
+      background-position: 200% center;
+    }
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 3s ease-in-out infinite;
+  }
+  
+  .animate-energy-flow {
+    background: linear-gradient(90deg, var(--vie-gold), var(--vie-dusty-teal), var(--vie-gold));
+    background-size: 200% 200%;
+    animation: energy-flow 3s ease infinite;
+  }
+  
+  .animate-fade-in-up {
+    animation: fade-in-up 0.6s ease-out forwards;
+  }
+  
+  .animate-emergency-pulse {
+    animation: emergency-pulse 2s ease-in-out infinite;
+  }
+  
+  .animate-energy-border {
+    background: linear-gradient(90deg, var(--vie-gold), var(--vie-dusty-teal), var(--vie-gold));
+    background-size: 200% 100%;
+    animation: energy-border 3s linear infinite;
+  }
+  
+  .animate-shimmer {
+    background: linear-gradient(90deg, transparent, rgba(191, 171, 57, 0.3), transparent);
+    background-size: 200% 100%;
+    animation: shimmer 2s infinite;
+  }
+  
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    
+    .animate-pulse-glow,
+    .animate-energy-flow,
+    .animate-fade-in-up,
+    .animate-emergency-pulse,
+    .animate-energy-border,
+    .animate-shimmer {
+      animation: none;
+    }
+  }
+}
